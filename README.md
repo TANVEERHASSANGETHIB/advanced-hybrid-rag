@@ -87,7 +87,7 @@ advanced-hybrid-rag/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/advanced-hybrid-rag.git
+git clone https://github.com/TANVEERHASSANGETHIB/advanced-hybrid-rag.git
 cd advanced-hybrid-rag
 
 python -m venv venv
